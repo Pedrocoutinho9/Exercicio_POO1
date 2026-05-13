@@ -1,0 +1,14 @@
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\bin\Debug\net10.0\Exercicio POO.exe
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\bin\Debug\net10.0\Exercicio POO.deps.json
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\bin\Debug\net10.0\Exercicio POO.runtimeconfig.json
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\bin\Debug\net10.0\Exercicio POO.dll
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\bin\Debug\net10.0\Exercicio POO.pdb
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\obj\Debug\net10.0\Exercicio POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\obj\Debug\net10.0\Exercicio POO.AssemblyInfoInputs.cache
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\obj\Debug\net10.0\Exercicio POO.AssemblyInfo.cs
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\obj\Debug\net10.0\Exercicio POO.csproj.CoreCompileInputs.cache
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\obj\Debug\net10.0\Exercicio POO.dll
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\obj\Debug\net10.0\refint\Exercicio POO.dll
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\obj\Debug\net10.0\Exercicio POO.pdb
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\obj\Debug\net10.0\Exercicio POO.genruntimeconfig.cache
+C:\Users\pedri\RiderProjects\Solution1\Exercicio POO\obj\Debug\net10.0\ref\Exercicio POO.dll
